@@ -1,14 +1,12 @@
-# Elections 2026 — Project draft
+# Elections 2026 (Archived)
 
-This project will compare official party programmes for the Spanish general election on 29 November 2026. The date comes from [BOE-A-2026-20742](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742).
+> **Archived (2026-12-13):** This project ended following the Spanish general election on 29 November 2026. The repository is preserved in a read-only archival state for historical reference. Active development, deployments, pull requests, and issue tracking are closed.
 
-**Status (2026-10-12):** The static comparator and authenticated private hosting exist. PR #68 adds the mock quiz foundation. The 2023 political content is withdrawn pending authentic human review. The public site and real quiz are not approved for release.
+This project compared official party programmes for the Spanish general election on 29 November 2026. The date comes from [BOE-A-2026-20742](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742).
 
-Maintained by [barnolacesc](https://github.com/barnolacesc). The planned personal repository is [barnolacesc/elecciones2026](https://github.com/barnolacesc/elecciones2026); the transfer is pending. Hosting remains on IONOS. See the [repository transfer runbook](ops/REPOSITORY-TRANSFER.md).
+Maintained by [barnolacesc](https://github.com/barnolacesc) under [barnolacesc/elecciones2026](https://github.com/barnolacesc/elecciones2026). The sections below remain as historical documentation from the project's active phase.
 
-Use the [GitHub task index](https://github.com/c2ventures/elecciones2026/issues/78) for remaining work. See the [current pilot audit](docs/PILOT-2023-AUDIT.md) for the content boundary.
-
-## MVP
+## Historical overview (MVP)
 
 The Spanish-language, mobile-first site will compare reviewed programme statements by topic. Each statement will link to its source document, page or section, and version. The site will show missing source data as missing data, not as a party position. See [ROADMAP.md](ROADMAP.md) and the [OpenSpec MVP change](openspec/changes/mvp-programme-comparison/).
 
