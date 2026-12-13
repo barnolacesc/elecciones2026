@@ -1,4 +1,6 @@
-# Elections 2026 — Roadmap draft 0.3
+# Elections 2026 — Roadmap draft 0.3 (Archived)
+
+> **Archived (2026-12-13):** This project ended following the 29 November 2026 general election. This roadmap is preserved as a historical record only; no further phases or packages are active.
 
 **2026-11-11 owner direction:** Prepare the 2026 comparator from the programmes
 now registered by E0.4, remove the 2023 rehearsal from the default preview, and

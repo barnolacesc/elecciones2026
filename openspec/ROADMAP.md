@@ -1,4 +1,6 @@
-# Project delivery roadmap
+# Project delivery roadmap (Archived)
+
+> **Archived (2026-12-13):** This project ended following the 29 November 2026 general election. All work packages and OpenSpec changes are closed and preserved for historical reference only.
 
 ## Current package (2026-11-11)
 
